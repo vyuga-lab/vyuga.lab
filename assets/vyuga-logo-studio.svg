@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 212 44" width="960" height="200">
+  <defs><linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="0%">
+    <stop offset="0%" stop-color="#0D1117"/>
+    <stop offset="100%" stop-color="#161B22"/>
+  </linearGradient></defs>
+  <rect x="0.5" y="0.5" width="211" height="43" rx="8" fill="url(#bg)" stroke="#30363D" stroke-width="1"/>
+  <text x="16" y="28" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="600" fill="#F8FAFC">vyuga<tspan fill="#38BDF8">.</tspan><tspan fill="#94A3B8" font-weight="500">lab</tspan></text>
+  <rect x="132" y="12" width="14" height="3" rx="1" fill="#38BDF8" opacity="0.9"/>
+  <rect x="152" y="12" width="5" height="3" rx="1" fill="#7DD3FC" opacity="0.7"/>
+  <rect x="163" y="12" width="3" height="3" rx="1" fill="#BAE6FD" opacity="0.5"/>
+  <rect x="128" y="20" width="22" height="3" rx="1" fill="#38BDF8" opacity="0.95"/>
+  <rect x="156" y="20" width="9" height="3" rx="1" fill="#7DD3FC" opacity="0.75"/>
+  <rect x="171" y="20" width="4" height="3" rx="1" fill="#BAE6FD" opacity="0.55"/>
+  <rect x="181" y="20" width="3" height="3" rx="1" fill="#BAE6FD" opacity="0.4"/>
+  <rect x="136" y="28" width="16" height="3" rx="1" fill="#38BDF8" opacity="0.85"/>
+  <rect x="158" y="28" width="6" height="3" rx="1" fill="#7DD3FC" opacity="0.65"/>
+  <rect x="170" y="28" width="3" height="3" rx="1" fill="#BAE6FD" opacity="0.45"/>
+</svg>
